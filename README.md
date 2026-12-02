@@ -21,6 +21,12 @@
 
 ---
 
+## 🎬 Live Bivariate Hawkes & VPIN Adverse-Selection Defense
+
+![NeuroQuant Hawkes VPIN Live](benchmarks/neuroquant_hawkes_vpin_live.gif)
+
+---
+
 ## ⚡ The Billion-Dollar Problem: The Inefficiency of Synchronous AI in HFT
 
 Standard Deep Learning (LSTMs, Transformers, CNNs) fails in ultra-low-latency high-frequency trading for three fundamental reasons:
